@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Agro Forte - Futuro Sustentável</title>
+
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<header>
+<div class="topbar">
+
+<div class="logo">🌱 Agro Forte</div>
+
+<nav>
+<a href="#inicio">Início</a>
+<a href="#acoes">Ações</a>
+<a href="#tecnologia">Tecnologia</a>
+<a href="#galeria">Galeria</a>
+</nav>
+
+<button class="menuBtn" onclick="abrirMenu()">☰</button>
+
+</div>
+</header>
+
+<!-- MENU LATERAL -->
+<div id="menuLateral" class="menuLateral">
+
+<h3>⚙️ Menu</h3>
+
+<button onclick="abrirPagina('iot')">📡 IoT no Agro</button>
+<button onclick="abrirPagina('drones')">🚜 Drones Agrícolas</button>
+<button onclick="abrirPagina('agua')">💧 Uso da Água</button>
+<button onclick="abrirPagina('energia')">☀️ Energia Solar</button>
+<button onclick="abrirPagina('reflorestamento')">🌳 Reflorestamento</button>
+
+<hr>
+
+<h3>♿ Acessibilidade</h3>
+
+<button onclick="aumentarFonte()">A+</button>
+<button onclick="diminuirFonte()">A-</button>
+<button onclick="alternarTema()">🌙 Tema</button>
+<button onclick="alternarContraste()">⚡ Contraste</button>
+
+</div>
+
+<!-- HERO -->
+<section id="inicio" class="hero">
+
+<div>
+<h1>Agro Forte, Futuro Sustentável</h1>
+
+<p>
+A união entre tecnologia e natureza está transformando o agronegócio em um setor mais inteligente, produtivo e sustentável.
+</p>
+
+<button class="btn" onclick="abrirPagina('explorar')">
+Explorar o Projeto
+</button>
+
+</div>
+
+<img src="https://images.unsplash.com/photo-1500595046743-cd271d694d30">
+
+</section>
+
+<!-- AÇÕES -->
+<section id="acoes">
+
+<h2>Ações Sustentáveis</h2>
+
+<div class="grid">
+
+<button class="card" onclick="abrirPagina('agua')">💧 Água</button>
+<button class="card" onclick="abrirPagina('energia')">☀️ Energia</button>
+<button class="card" onclick="abrirPagina('reflorestamento')">🌳 Reflorestamento</button>
+
+</div>
+
+</section>
+
+<!-- TECNOLOGIA -->
+<section id="tecnologia">
+
+<h2>Tecnologia no Campo</h2>
+
+<div class="grid">
+
+<button class="box" onclick="abrirPagina('iot')">📡 IoT Rural</button>
+<button class="box" onclick="abrirPagina('drones')">🚜 Drones Agrícolas</button>
+<button class="box" onclick="abrirPagina('agricultura')">🌾 Agricultura Inteligente</button>
+
+</div>
+
+</section>
+
+<!-- GALERIA -->
+<section id="galeria">
+
+<h2>Galeria</h2>
+
+<div class="grid">
+
+<img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6">
+<img src="https://images.unsplash.com/photo-1509391366360-2e959784a276">
+<img src="https://images.unsplash.com/photo-1625246333195-78d9c38ad449">
+
+</div>
+
+</section>
+
+<footer>
+<p>© 2026 Agro Forte - Futuro Sustentável</p>
+</footer>
+
+<!-- OVERLAY -->
+<div id="overlay" class="overlay">
+
+<div class="overlay-content">
+
+<button class="voltar" onclick="fecharPagina()">← Voltar</button>
+
+<div id="conteudoPagina"></div>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
